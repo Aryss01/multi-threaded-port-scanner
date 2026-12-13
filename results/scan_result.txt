@@ -1,0 +1,12 @@
+﻿=== Cok Is Parcacikli TCP Port Tarayici ===
+Hedef adres (orn. scanme.nmap.org): scanme.nmap.org
+Port araligi (orn. 1-1024): 1-1024
+
+[*] Hedef: scanme.nmap.org (45.33.32.156)
+[*] Taranan Aralik: 1-1024 | Thread Sayisi: 75
+-------------------------------------------------------
+[+] Port 53    | Durum: ACIK | Servis: DOMAIN
+[+] Port 80    | Durum: ACIK | Servis: HTTP
+-------------------------------------------------------
+[*] Tarama tamamlandi. Toplam 2 acik port bulundu.
+[*] Gecen Sure: 14.17 saniye
